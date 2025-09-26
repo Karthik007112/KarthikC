@@ -1,0 +1,35 @@
+body{
+
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #0d0d0d; /* Black background */
+            font-family: Arial, sans-serif;
+            color: #fff;
+
+
+        }
+        .main-block{
+           border: 2PX solid rgb(153, 51, 117);
+           border-radius: 5%;
+           box-shadow:rgb(253, 17, 17);
+            width: 300px;
+            height: 450PX;
+        }
+        .radio{
+            margin-left: 40px;
+            margin-right: 40px;
+             display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        a{
+            margin-inline-end: auto;
+            color: #fff;
+            
+        }
+button{
+    border-radius: 10px;
+}
